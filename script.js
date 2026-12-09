@@ -36,5 +36,15 @@ const quotes = [
     {text:"The best revenge is massive success.",
         author: "Frank  Sinatra"
     },
+    {text:"You can't us eup creativity. The more you use, the more you have.",
+        author:"Maya Angelou"
+    },
+    {text:"The secret of getting ahead is getting started.",
+        author:"Mark Twain"
+    },
+    {text:"You don't have to be great to start, but you have to start to be great.",
+        author: "Zig Ziglar"
+    },
+
 
 ]
