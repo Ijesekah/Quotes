@@ -1,0 +1,1 @@
+alert('Click the generate button to randomize quotes')
