@@ -45,6 +45,28 @@ const quotes = [
     {text:"You don't have to be great to start, but you have to start to be great.",
         author: "Zig Ziglar"
     },
+    {text:"Never let the fear of striking out keep you from playing the game.",
+         author: "Babe Ruth"
+    },
+    {text:"The question isn't whois going to let me; its's who is going to stop me.",
+        author: "Ayn Rand" 
+    },
+    {text:"The only way to achieve the impossible is to believe that it is possible.",
+        author: "Charles Kingsleigh"
+    },
+    {text:"Hardships often prepare ordinary people for an extraordinary destiny.",
+        author: "C.S Lewis"
+    },
+    {text:"Keep your face always towards the sunshine and shadows will fall behind you.",
+        author: "Walt Disney"
+    }
+];
+function generateQuote() {
+    let randomIndex = Math.floor(Math.random() * quotes.length) ;
+    let q = quotes[randomIndex];
 
+    document.getElementById("quote").textContent =  '"' + q.text + '""';
+    document.getElementById("author").textContent = "~ " + q.author;
+}
 
-]
+generateQuote();
