@@ -1,8 +1,12 @@
+/*Created by Ijesekah*/
 *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 
 }
 body{
-    background-color: aqua;
+    background-color: rgb(91, 6, 94);
 }
 .header{
     color: white;
@@ -11,15 +15,16 @@ body{
 }
 .card{
     border: 3px solid #011b1b;
-    border-radius: 10px;
+    border-radius: 20px;
     background-color: white;
     margin: auto;
     width: 70%;
+    padding-top: 20px;
 }
 #quote{
     font-size: 30px;
     font-family: 'fantasy', Arial, Helvetica, sans-serif;
-    color: aqua;
+    color: black;
     text-align: center;
     line-height: 1.5s;
 }
@@ -27,6 +32,7 @@ body{
     font-weight: bold;
     font-family: 'Arial', Helvetica, sans-serif;
     font-style: italic;
+    text-align: center;
 }
 button{
     background-color: #40cc40;

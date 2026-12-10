@@ -1,3 +1,4 @@
+//Created by Ijesekah//
 alert('Click the regenerate button to randomize quotes')
 const quotes = [
     {text:"Success is not final, failure is not fatal:it is courage to continue that counts.",
@@ -15,7 +16,7 @@ const quotes = [
     {text:"If you do it,you can do it.",
         author: "Walt Disney"
     },
-    {text:"Don't watch the clock, do waht it does.Keep going.",
+    {text:"Don't watch the clock, do what it does.Keep going.",
         author: "Sam Levenson"
     },
     {text:"Do not wait to strike till the iron is hot; but make it hot by striking.",
@@ -36,7 +37,7 @@ const quotes = [
     {text:"The best revenge is massive success.",
         author: "Frank  Sinatra"
     },
-    {text:"You can't us eup creativity. The more you use, the more you have.",
+    {text:"You can't use up creativity. The more you use, the more you have.",
         author:"Maya Angelou"
     },
     {text:"The secret of getting ahead is getting started.",
@@ -48,7 +49,7 @@ const quotes = [
     {text:"Never let the fear of striking out keep you from playing the game.",
          author: "Babe Ruth"
     },
-    {text:"The question isn't whois going to let me; its's who is going to stop me.",
+    {text:"The question isn't who is going to let me; its's who is going to stop me.",
         author: "Ayn Rand" 
     },
     {text:"The only way to achieve the impossible is to believe that it is possible.",
@@ -65,7 +66,7 @@ function generateQuote() {
     let randomIndex = Math.floor(Math.random() * quotes.length) ;
     let q = quotes[randomIndex];
 
-    document.getElementById("quote").textContent =  '"' + q.text + '""';
+    document.getElementById("quote").textContent = '"' + q.text + '"';
     document.getElementById("author").textContent = "~ " + q.author;
 }
 
